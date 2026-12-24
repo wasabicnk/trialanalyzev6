@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "structurescout",
+  "version": "${version}",
+  "name": "Trial Analyze",
+  "description": "Client-side HUD showing the structure you are standing in, with trial spawner / vault counts for Trial Chambers.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/structurescout/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.structurescout.client.StructureScoutClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
